@@ -1,0 +1,37 @@
+# Build / CMake
+build/
+Build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Object / binary
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.su
+*.d
+*.a
+*.lib
+
+# Debug / OS
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local setup log
+_git_setup_log.txt
